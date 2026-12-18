@@ -6,6 +6,8 @@ import Factorization from './components/Factorization.vue'
 import BaseConverter from './components/BaseConverter.vue'
 
 const activeTab = ref('linear')
+console.log("abbc");
+
 </script>
 
 <template>
