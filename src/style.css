@@ -1,0 +1,145 @@
+/* Глобальные сбросы */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f0f4f8;
+  color: #2c3e50;
+}
+
+/* App.vue — главный контейнер, меню и контент */
+.app {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.app h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+.workspace {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.menu-left,
+.menu-right {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 0 0 180px;
+}
+
+.menu-left button,
+.menu-right button {
+  padding: 10px 12px;
+  border: 1px solid #cbd5e0;
+  background: #e8eef5;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: 0.2s;
+  font-size: 13px;
+  color: #2c3e50;
+  text-align: left;
+}
+
+.menu-left button:hover,
+.menu-right button:hover {
+  background: #d5e2ef;
+  border-color: #a0b8d1;
+}
+
+.menu-left button.active,
+.menu-right button.active {
+  background: #3498db;
+  color: white;
+  border-color: #3498db;
+}
+
+.content {
+  flex: 1;
+  min-width: 0;
+  border: 1px solid #cbd5e0;
+  padding: 20px;
+  border-radius: 8px;
+  background: #fafcff;
+}
+
+/* Общий стиль для 4 компонентов */
+
+.task {
+  display: flex;
+  flex-direction: column;
+}
+
+.task h2 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  font-size: 18px;
+  color: #2c3e50;
+}
+
+.field {
+  margin-bottom: 10px;
+  display: flex;
+  align-items: center;
+}
+
+.field label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.field input,
+.field select {
+  padding: 6px 8px;
+  border: 1px solid #b0bfd0;
+  border-radius: 4px;
+  font-size: 14px;
+  background: white;
+  color: #2c3e50;
+}
+
+.field input:focus,
+.field select:focus {
+  outline: none;
+  border-color: #3498db;
+  box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.2);
+}
+
+
+.task-button {
+  align-self: flex-start;
+  padding: 8px 15px;
+  cursor: pointer;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+.task-button:hover {
+  background: #2980b9;
+}
+
+.error {
+  color: #d33;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.result {
+  color: #1a5a8a;
+  margin-top: 10px;
+  font-weight: bold;
+}
